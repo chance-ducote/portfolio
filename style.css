@@ -443,10 +443,17 @@ header {
 
 .project-image {
     height: 160px;
+    overflow: hidden;
     background-color: var(--bg-card);
     margin-bottom: var(--space-lg);
     border-radius: var(--radius-sm);
     color: var(--text-secondary);
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .project-link {
@@ -455,6 +462,81 @@ header {
 
 .project-link:hover {
     text-decoration: underline;
+}
+
+
+/* 3D MODEL VIEWER MODAL */
+
+#model-modal {
+    position: fixed;
+    inset: 0;
+    width: 90%;
+    max-width: 1100px;
+    height: 80vh;
+    max-height: 90vh;
+    margin: auto;
+    padding: 0;
+    background-color: var(--bg-secondary);
+    border: var(--border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+
+/* Dim the portfolio behind the modal */
+#model-modal::backdrop {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+/* Interactive model viewer */
+#project-model {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* Close button */
+#close-model {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 10;
+    width: 40px;
+    height: 40px;
+    background-color: var(--bg-card);
+    color: var(--text-primary);
+    border: none;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: background-color var(--transition-fast);
+}
+
+#close-model:hover {
+    background-color: var(--accent);
+    color: var(--bg-primary);
+}
+
+/* Prevent background scrolling while modal is open */
+body:has(#model-modal[open]) {
+    overflow: hidden;
+}
+
+
+/* RESUME */
+
+.resume-intro {
+    text-align: center;
+    margin-bottom: var(--space-2xl);
+}
+
+.resume-viewer {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    height: 850px;
+    margin: 0 auto;
+    border: var(--border);
+    border-radius: var(--radius-lg);
 }
 
 /* CONTACT */

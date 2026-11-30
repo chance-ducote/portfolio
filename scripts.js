@@ -1,4 +1,3 @@
-
 // Update the copyright year automatically.
 document.getElementById("year").textContent = new Date().getFullYear();
 
@@ -93,3 +92,43 @@ function typeCode() {
 
 // Start the animation.
 typeCode();
+
+
+
+// 3D MODEL VIEWER MODAL
+
+const modelModal = document.getElementById("model-modal");
+const projectModel = document.getElementById("project-model");
+const closeModel = document.getElementById("close-model");
+const modelLinks = document.querySelectorAll(".model-link");
+
+// Open the modal and load the selected model.
+modelLinks.forEach(function(link) {
+
+    link.addEventListener("click", function(event) {
+        event.preventDefault();
+
+        projectModel.setAttribute("src", link.dataset.model);
+
+        modelModal.showModal();
+    });
+
+});
+
+// Close the modal using the close button.
+closeModel.addEventListener("click", function() {
+    modelModal.close();
+});
+
+// Close the modal when clicking outside of it.
+modelModal.addEventListener("click", function(event) {
+    if (event.target === modelModal) {
+        modelModal.close();
+    }
+});
+
+// Unload the model when the modal closes.
+modelModal.addEventListener("close", function() {
+    projectModel.removeAttribute("src");
+});
+

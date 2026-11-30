@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="keywords" content="submit indie game, sell indie games, indie developers, publish indie game, game submission, Indie Game Hub">
+        <meta name="description" content="Submit your indie game to Indie Game Hub for review and the opportunity to sell your game through the Indie Game Hub storefront.">
+        <meta name="copyright" content="Copyright 2026 Indie Game Hub">
+        <meta name="author" content="Chance Ducote">
+        <meta name="robots" content="index, follow">
+        
+        <title>Indie Game Hub | Submit a Game</title>
+
+        <link rel="icon" type="image/png" href="images/favicon.ico">
+        <link rel="stylesheet" href="CSS/styles.css">
+        <script src="JS/scripts.js" defer></script>
+    </head>
+
+    <body>
+        <header>
+            <section class="header-top">
+                <a class="logo" href="index.html">
+                    <img src="images/gamepad-solid-full.svg" alt="">
+                    <h1>Indie Game Hub</h1>
+                </a>
+
+                <section class="header-tools">
+                    
+                    <!-- start of freefind search box html -->
+                    <table cellpadding=0 cellspacing=0 border=0 >
+                    <tr>
+                        <td  style="font-family: Arial, Helvetica, sans-serif; font-size: 7.5pt;">
+                            <form style="margin:0px; margin-top:4px;" action="https://search.freefind.com/find.html" method="get" accept-charset="utf-8" target="_self">
+                            <input type="hidden" name="si" value="15301922">
+                            <input type="hidden" name="pid" value="r">
+                            <input type="hidden" name="n" value="0">
+                            <input type="hidden" name="_charset_" value="">
+                            <input type="hidden" name="bcd" value="&#247;">
+                            <input type="text" name="query" size="15"> 
+                            <input type="submit" value="search">
+                            </form>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="text-align:left; font-family: Arial, Helvetica, sans-serif;	font-size: 7.5pt; padding-top:4px;">
+                            <a style="text-decoration:none; color:gray;" href="https://www.freefind.com"  rel="nofollow">search engine</a><a style="text-decoration:none; color:gray;" href="https://www.freefind.com"  rel="nofollow"> by
+                            <span style="color: #606060;">freefind</span></a>
+                        </td>
+
+                    </tr>
+                    </table>
+                    <!-- end of freefind search box html -->
+
+                    <a href="#">
+                        <img src="images/cart-shopping-solid-full.svg" alt="Shopping Cart">
+                    </a>
+
+                    <a href="#">
+                        <img src="images/bell-solid-full.svg" alt="Notifications">
+                    </a>
+
+                    <a href="#">
+                        <img src="images/circle-user-solid-full.svg" alt="User Account">
+                    </a>
+                </section>
+            </section>
+
+            <nav>
+                <ul>
+                    <li><a href="history.html">History</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="developers.html">Developers</a></li>
+                    <li><a href="newsletter.html">Newsletter</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <section>
+                <h2>Submit Your Game</h2>
+                <p>
+                    We're always looking for amazing indie games to feature on Indie Game Hub.
+                    Fill out the form below and submit your game. The IGH Product Review Team will 
+                    confirm your game runs and fits within our Community Standards. Once your game 
+                    is accepted in the shop, you'll gain access to your "Seller" page where you 
+                    can see your game's stats and manage the business side of things.
+                </p>
+
+                <form 
+                    id="game-submission"
+                    action="mailto:submissions@indiegamehub.io"
+                    method="post"
+                    enctype="text/plain"
+                >
+                    <section>
+                        <label for="developer-name">Developer Name / Studio Name *</label>
+                        <input type="text" id="developer-name" name="developer-name" 
+                            placeholder="My Wonderful Studio" tabindex="0">
+                    </section>
+
+                    <section>
+                        <label for="developer-email">Contact Email *</label>
+                        <input type="text" id="developer-email" name="developer-email" 
+                            placeholder="me@gamedev.com" tabindex="0">
+                    </section>
+
+                    <section>
+                        <label for="developer-website">Website</label>
+                        <input type="url" id="developer-website" name="developer-website" 
+                            placeholder="mystudio.com" tabindex="0">
+                    </section>
+
+                    <section>
+                        <label for="developer-social">Social Media</label>
+                        <input type="text" id="developer-social" name="developer-social" 
+                            placeholder="Instagram, Twitter, Twitch, etc..." tabindex="0">
+                    </section>
+
+                    <section>
+                        <label for="game-title">Game Title *</label>
+                        <input type="text" id="game-title" name="game-title" 
+                            placeholder="Awesome Indie Game" tabindex="0">
+                    </section>
+
+                    <section>
+                        <label for="price">Price (USD) *</label>
+                        <input type="number" id="price" name="price" placeholder="0.00" 
+                            tabindex="0">
+                    </section>
+
+                    <section class="game-description">
+                        <label for="game-description">Game Description *</label>
+                        <textarea id="game-description" name="game-description" rows="8" maxlength="2000" 
+                            placeholder="Describe your game" tabindex="0"></textarea>
+                    </section>
+
+                    <fieldset class="game-status">
+                        <legend>Game Status *</legend>
+
+                        <label>
+                            <input type="radio" name="game-status" value="released" tabindex="0">
+                            Released
+                        </label>
+
+                        <label>
+                            <input type="radio" name="game-status" value="early-access" tabindex="0">
+                            Early Access
+                        </label>
+                    </fieldset>
+
+                    <fieldset class="platforms">
+                        <legend>Supported Platforms *</legend>
+
+                        <label>
+                            <input type="checkbox" name="platform" value="windows" tabindex="0">
+                            Windows
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="platform" value="macos" tabindex="0">
+                            macOS
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="platform" value="linux" tabindex="0">
+                            Linux
+                        </label>
+                    </fieldset>
+
+                    <section>
+                        <label for="genre">Genre *</label>
+                        <select id="genre" name="genre" tabindex="0">
+                            <option value="">Select a genre</option>
+                            <option value="action">Action</option>
+                            <option value="adventure">Adventure</option>
+                            <option value="rpg">RPG</option>
+                            <option value="strategy">Strategy</option>
+                            <option value="platformer">Platformer</option>
+                            <option value="puzzle">Puzzle</option>
+                            <option value="simulation">Simulation</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </section>
+
+                    <section>
+                        <label for="trailer">Trailer URL</label>
+                        <input type="url" id="trailer" name="trailer" 
+                            placeholder="twitch.com/mygametrailer" tabindex="0">
+                    </section>
+
+                    <section>
+                        <label for="game-file">Game File *</label>
+                        <input type="file" id="game-file" name="game-file" tabindex="0">
+                    </section>
+
+                    <section>
+                        <label for="game-image">Game Images *</label>
+                        <input type="file" id="game-image" name="game-image" accept="image/*" 
+                            multiple tabindex="0">
+                    </section>
+
+                    <section class="form-buttons">
+                        <button class="button" type="reset" tabindex="0">Reset Form</button>
+                        <button class="button" type="submit" tabindex="0">Submit Game</button>
+                    </section>
+
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <section class="footer-links">
+                <a href="#">
+                    <img src="images/discord-brands-solid-full.svg" alt="Discord">
+                </a>
+
+                <a href="#">
+                    <img src="images/twitch-brands-solid-full.svg" alt="Twitch">
+                </a>
+
+                <a href="#">
+                    <img src="images/reddit-alien-brands-solid-full.svg" alt="Reddit">
+                </a>
+
+                <a href="#">
+                    <img src="images/instagram-brands-solid-full.svg" alt="Instagram">
+                </a>
+            </section>
+
+            <p id="date-time"></p>
+
+            <a class="privacy" href="privacy.html">Privacy Policy</a>
+        </footer>
+    </body>
+</html>

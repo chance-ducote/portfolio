@@ -15,6 +15,11 @@
     
     <link rel="stylesheet" href="style.css">
     <script src="scripts.js" defer></script>
+
+    <!-- Google Model Viewer -->
+    <script type="module"
+        src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js">
+    </script>
 </head>
 
 <body>
@@ -31,6 +36,7 @@
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#resume">Resume</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
@@ -112,7 +118,8 @@
                             software testing, quality assurance, and software project 
                             management. My work focuses on identifying software defects, 
                             verifying system functionality, and contributing to the 
-                            delivery of reliable, high-quality software.
+                            delivery of reliable, high-quality software. I also dabble in 
+                            3D modeling and game design.
                         </p>
 
                         <p>
@@ -226,37 +233,98 @@
 
                     <article class="project-card">
                         <div class="project-image">Project Image</div>
-                        <h3>Project One</h3>
+                        <h3>Indie Game Hub</h3>
                         <p>
                             A brief description of the project,
                             its purpose, and technologies used.
                         </p>
-                        <a href="#" class="project-link">View Project</a>
+                        <a href="projects/indie-game-hub/index.html" class="project-link" target="_blank">View Project</a>
                     </article>
 
                     <article class="project-card">
                         <div class="project-image">Project Image</div>
-                        <h3>Project Two</h3>
+                        <h3>Simple Portfolio Project</h3>
                         <p>
                             A brief description of the project,
                             its purpose, and technologies used.
                         </p>
-                        <a href="#" class="project-link">View Project</a>
+                        <a href="projects/simple-portfolio/index.html" class="project-link" target="_blank">View Project</a>
                     </article>
 
                     <article class="project-card">
                         <div class="project-image">Project Image</div>
-                        <h3>Project Three</h3>
+                        <h3>UMGC Event Registration Form</h3>
                         <p>
                             A brief description of the project,
                             its purpose, and technologies used.
                         </p>
-                        <a href="#" class="project-link">View Project</a>
+                        <a href="projects/umgc-event-registration/event_registration.html" 
+                        class="project-link" target="_blank">View Project</a>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">Project Image</div>
+                        <h3>3D Modeled Room</h3>
+                        <p>
+                            A brief description of the project,
+                            its purpose, and technologies used.
+                        </p>
+                        <a href="models/room.glb" class="project-link model-link"
+                        data-model="models/room.glb">
+                            View Project
+                        </a>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">Project Image</div>
+                        <h3>Game Project 1</h3>
+                        <p>
+                            A brief description of the project,
+                            its purpose, and technologies used.
+                        </p>
+                        <a href="#" class="project-link" target="_blank">View Project</a>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">Project Image</div>
+                        <h3>Game Project 2</h3>
+                        <p>
+                            A brief description of the project,
+                            its purpose, and technologies used.
+                        </p>
+                        <a href="#" class="project-link" target="_blank">View Project</a>
                     </article>
 
                 </div>
             </div>
         </section>
+
+
+        <!-- RESUME -->
+        <section id="resume" class="section">
+            <div class="container">
+                <h2>Resume</h2>
+
+                <div class="resume-intro">
+                    <p>
+                        View or download my resume to learn more about
+                        my professional experience, education, and
+                        technical qualifications.
+                    </p>
+
+                    <a href="documents/Resume-ChanceDucote.pdf" class="btn" download target="_blank">
+                        Download Resume
+                    </a>
+                </div>
+
+                <iframe
+                    src="documents/Resume-ChanceDucote.pdf"
+                    class="resume-viewer"
+                    title="Professional Resume">
+                </iframe>
+            </div>
+        </section>
+
 
         <!-- CONTACT -->
         <section id="contact" class="section">
@@ -297,6 +365,27 @@
     <footer>
         <p>&copy; <span id="year"></span> Chance Ducote. All rights reserved.</p>
     </footer>
+
+    <!-- 3D MODEL VIEWER MODAL -->
+    <dialog id="model-modal" aria-label="Interactive 3D model">
+
+        <button id="close-model"
+                type="button"
+                aria-label="Close model viewer">
+            &times;
+        </button>
+
+        <model-viewer
+            id="project-model"
+            alt="Interactive 3D project model"
+            camera-controls
+            auto-rotate
+            rotation-per-second="15deg"
+            shadow-intensity="1"
+            touch-action="pan-y">
+        </model-viewer>
+
+    </dialog>
 
 </body>
 </html>
