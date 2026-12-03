@@ -232,7 +232,9 @@
                 <div class="projects-grid">
 
                     <article class="project-card">
-                        <div class="project-image">Project Image</div>
+                        <div class="project-image">
+                            <img src="images/igh.png">
+                        </div>
                         <h3>Indie Game Hub</h3>
                         <p>
                             A brief description of the project,
@@ -242,7 +244,9 @@
                     </article>
 
                     <article class="project-card">
-                        <div class="project-image">Project Image</div>
+                        <div class="project-image">
+                            <img src="images/portfolio.png">
+                        </div>
                         <h3>Simple Portfolio Project</h3>
                         <p>
                             A brief description of the project,
@@ -252,7 +256,9 @@
                     </article>
 
                     <article class="project-card">
-                        <div class="project-image">Project Image</div>
+                        <div class="project-image">
+                            <img src="images/umgc-event.png">
+                        </div>
                         <h3>UMGC Event Registration Form</h3>
                         <p>
                             A brief description of the project,
@@ -263,7 +269,9 @@
                     </article>
 
                     <article class="project-card">
-                        <div class="project-image">Project Image</div>
+                        <div class="project-image">
+                            <img src="images/room.png">
+                        </div>
                         <h3>3D Modeled Room</h3>
                         <p>
                             A brief description of the project,
@@ -276,13 +284,46 @@
                     </article>
 
                     <article class="project-card">
+                        <div class="project-image">
+                            <img src="images/donut.png">
+                        </div>
+                        <h3>3D Donut</h3>
+                        <p>
+                            A brief description of the project,
+                            its purpose, and technologies used.
+                        </p>
+                        <a href="models/donut.glb" class="project-link model-link"
+                        data-model="models/donut.glb">
+                            View Project
+                        </a>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="images/mug.png">
+                        </div>
+                        <h3>3D Coffee Mug</h3>
+                        <p>
+                            A brief description of the project,
+                            its purpose, and technologies used.
+                        </p>
+                        <a href="models/mug.glb" class="project-link model-link"
+                        data-model="models/mug.glb">
+                            View Project
+                        </a>
+                    </article>
+
+                    <article class="project-card">
                         <div class="project-image">Project Image</div>
                         <h3>Game Project 1</h3>
                         <p>
                             A brief description of the project,
                             its purpose, and technologies used.
                         </p>
-                        <a href="#" class="project-link" target="_blank">View Project</a>
+                        <a href="games/depth-raid/index.html" class="project-link game-link"
+                        data-game="games/depth-raid/index.html">
+                            Play Game
+                        </a>
                     </article>
 
                     <article class="project-card">
@@ -384,6 +425,23 @@
             shadow-intensity="1"
             touch-action="pan-y">
         </model-viewer>
+
+    </dialog>
+
+    <!-- UNITY GAME MODAL -->
+    <dialog id="game-modal" aria-label="Playable Unity game">
+
+        <button id="close-game"
+                type="button"
+                aria-label="Close game">
+            &times;
+        </button>
+
+        <iframe
+            id="game-viewer"
+            title="Unity Game"
+            allowfullscreen>
+        </iframe>
 
     </dialog>
 

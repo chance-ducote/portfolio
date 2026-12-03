@@ -467,7 +467,8 @@ header {
 
 /* 3D MODEL VIEWER MODAL */
 
-#model-modal {
+#model-modal,
+#game-modal {
     position: fixed;
     inset: 0;
     width: 90%;
@@ -495,7 +496,8 @@ header {
 }
 
 /* Close button */
-#close-model {
+#close-model,
+#close-game {
     position: absolute;
     top: 15px;
     right: 15px;
@@ -519,6 +521,14 @@ header {
 /* Prevent background scrolling while modal is open */
 body:has(#model-modal[open]) {
     overflow: hidden;
+}
+
+#project-model,
+#game-viewer {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
 }
 
 
